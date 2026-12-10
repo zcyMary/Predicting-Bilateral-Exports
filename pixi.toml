@@ -1,4 +1,7 @@
 [workspace]
+name = "gravity-trade"
+version = "1.0.0"
+description = "Predicting bilateral export values from CEPII gravity variables with GLMs and LightGBM."
 channels = ["conda-forge"]
 platforms = ["osx-arm64", "osx-64", "linux-64", "win-64"]
 
